@@ -1,0 +1,25 @@
+2025-11-16 11:14:58,824 - __main__ - INFO - Starting Unlock Protected PDF Tool service
+2025-11-16 11:14:58,868 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.182.12.154:5000
+2025-11-16 11:14:58,868 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-16 11:15:14,502 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:15:14] "GET / HTTP/1.1" 200 -
+2025-11-16 11:15:15,383 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:15:15] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-16 11:15:15,517 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:15:15] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-11-16 11:15:55,198 - __main__ - INFO - File uploaded to uploads\2dfcf2e6_merged_2_protected_1.pdf
+2025-11-16 11:15:55,200 - __main__ - INFO - Attempting to unlock PDF: uploads\2dfcf2e6_merged_2_protected_1.pdf
+2025-11-16 11:15:55,253 - __main__ - INFO - PDF is encrypted, attempting to authenticate...
+2025-11-16 11:15:55,282 - __main__ - INFO - Password authentication successful
+2025-11-16 11:15:55,284 - __main__ - INFO - PDF is not encrypted, copying as-is
+2025-11-16 11:15:55,301 - __main__ - INFO - PDF processed successfully: outputs\2dfcf2e6_merged_2_protected (1)_unlocked.pdf
+2025-11-16 11:15:55,309 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:15:55] "POST /unlock HTTP/1.1" 200 -
+2025-11-16 11:21:55,812 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:21:55] "GET / HTTP/1.1" 200 -
+2025-11-16 11:21:55,845 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:21:55] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-16 11:21:56,067 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:21:56] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-16 11:24:55,310 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:24:55] "GET / HTTP/1.1" 200 -
+2025-11-16 11:24:55,396 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:24:55] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-16 11:24:55,566 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:24:55] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-11-16 11:41:50,380 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:41:50] "GET / HTTP/1.1" 200 -
+2025-11-16 11:41:50,434 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:41:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-16 11:41:50,645 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 11:41:50] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
