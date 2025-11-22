@@ -3,7 +3,7 @@ services:
     name: unlock-protected-pdf
     env: python
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn app:app
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 2 --threads 2 --timeout 120 app:app
     envVars:
       - key: PYTHON_VERSION
         value: 3.11.0
@@ -12,4 +12,5 @@ services:
           type: web
           name: unlock-protected-pdf
           property: port
+
 
